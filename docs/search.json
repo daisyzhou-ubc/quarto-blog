@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html",
+    "href": "posts/mocap-ai-revolution/index.html",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "",
+    "text": "Have you ever wondered how movie characters in Avatar can make accurate facial expressions and movements just like human beings? The technology behind this is Motion Capture. Motion capture (mocap) is the process of recording the movement of a real person and mapping that movement onto a digital character. In a way, the human actor is the puppeteer and the 3D avatar model is the puppet. What started as expensive technology requiring specialized studios has been revolutionized by artificial intelligence. This post will take you through mocap’s evolution: from studio setups costing hundreds of thousands of dollars to AI-powered solutions you can run on a smartphone. Along the way, we’ll explore how data science solved technical challenges that once required teams of animators working for hours on every second of footage."
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#introduction",
+    "href": "posts/mocap-ai-revolution/index.html#introduction",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "",
+    "text": "Have you ever wondered how movie characters in Avatar can make accurate facial expressions and movements just like human beings? The technology behind this is Motion Capture. Motion capture (mocap) is the process of recording the movement of a real person and mapping that movement onto a digital character. In a way, the human actor is the puppeteer and the 3D avatar model is the puppet. What started as expensive technology requiring specialized studios has been revolutionized by artificial intelligence. This post will take you through mocap’s evolution: from studio setups costing hundreds of thousands of dollars to AI-powered solutions you can run on a smartphone. Along the way, we’ll explore how data science solved technical challenges that once required teams of animators working for hours on every second of footage."
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#the-evolution-of-motion-capture-a-brief-history",
+    "href": "posts/mocap-ai-revolution/index.html#the-evolution-of-motion-capture-a-brief-history",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "The Evolution of Motion Capture: A Brief History",
+    "text": "The Evolution of Motion Capture: A Brief History\nMotion capture technology has been evolving for over three decades. In 1993, the fighting game Virtua Fighter was among the first to use optical motion capture—a system that tracks reflective markers on a performer’s body using multiple cameras. Ten years later, The Lord of the Rings: The Two Towers captured Andy Serkis’s full-body movements to animate Gollum, combining performance capture with manual facial animation.\n\n\n\nVideo Game: Virtua Fighter using Mocap\n\n\n\n\n\nAndy Serkis in “The Lord of the Rings: The Two Towers”\n\n\nThe game-changer arrived in 2009 with Avatar. James Cameron’s team developed a head-mounted camera rig that captured actors’ facial performances in real-time, letting directors see the final Na’vi characters while filming (Menache, 2011).\n\n\n\nHead-mounted camera used in the filming of Avatar"
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#how-traditional-motion-capture-works",
+    "href": "posts/mocap-ai-revolution/index.html#how-traditional-motion-capture-works",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "How Traditional Motion Capture Works",
+    "text": "How Traditional Motion Capture Works\nTo capture movement, actors wear tight-fitting suits covered with 50 to 100 reflective markers placed on key joints—ankles, knees, hips, shoulders, elbows, and wrists. The studio looks like an empty warehouse with 8 to 32 infrared cameras mounted in a circle. These cameras track the markers using triangulation—similar to how GPS finds your location—calculating each marker’s 3D position up to 240 times per second (Kitagawa & Windsor, 2008). This technology is expensive. Professional mocap suits cost $2,000 to $5,000 each, while camera systems run $50,000 to $150,000 or more. A complete studio setup can cost half a million dollars (Vicon, 2024; OptiTrack, 2024).\n\n\n\nA Mocap Studio\n\n\nThe captured data starts as thousands of floating dots. Software connects these dots to create a digital skeleton, which is mapped onto a 3D character. However, the process has problems. If an actor crosses their arms, markers can be hidden from cameras—a problem called occlusion that creates missing data, causing the avatar to glitch."
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#motion-capture-challenges-occlusion-and-the-machine-learning-solution",
+    "href": "posts/mocap-ai-revolution/index.html#motion-capture-challenges-occlusion-and-the-machine-learning-solution",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "Motion Capture Challenges: Occlusion and the Machine Learning Solution",
+    "text": "Motion Capture Challenges: Occlusion and the Machine Learning Solution\nOcclusion happens whenever an actor turns away from cameras, puts a hand behind their back, makes fast movements, or when props block the markers. Since you can’t have infinite cameras, missing data is inevitable.\nBefore machine learning, fixing this was tedious. Animators watched footage frame by frame, manually setting positions where markers disappeared. The software would fill gaps by drawing straight lines between known points, but human movement isn’t linear, so this often looked unnatural. A skilled animator might spend hours correcting seconds of footage (Menache, 2011). Machine learning changed everything. AI now predicts missing marker positions by learning from millions of human movement videos (CMU, 2024). The models learn patterns—if your shoulder moves one way, your elbow typically follows a predictable path. Think of it as autocorrect for digital motion. What once took hours now happens in minutes, with better consistency and accuracy (Holden et al., 2016).\nTo make movements even more realistic, researchers developed Physics-Informed Neural Networks (PINNs). These combine machine learning with physics rules—joint limits, gravity, and collision detection. Like spell-check for physics, PINNs ensure impossible movements don’t appear. Your hand can’t pass through your leg, and your elbow can’t bend backwards (Raissi et al., 2019)."
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#dive-deeper-the-evolution-of-facial-motion-capture",
+    "href": "posts/mocap-ai-revolution/index.html#dive-deeper-the-evolution-of-facial-motion-capture",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "Dive Deeper: The Evolution of Facial Motion Capture",
+    "text": "Dive Deeper: The Evolution of Facial Motion Capture\nCapturing facial movement is even harder than body capture. The human face has around 43 muscles that create thousands of expressions. A slight eyebrow raise or tiny smile can completely change a character’s emotion. In the past, this required gluing 50 to 100 physical markers onto an actor’s face—uncomfortable, time-consuming, and restrictive. Today, computer vision has changed the game. AI systems like MediaPipe can track 468 or more virtual facial points using just standard video—no physical markers needed (Lugaresi et al., 2019). The AI identifies key facial features and tracks how they move, reconstructing 3D facial movement from 2D video.\n\n\n\nMediaPipe reconstructing 3D facial movement\n\n\nThe impact has been huge. Setup time dropped from hours to minutes. Actors perform more naturally. Directors see the final digital character during filming instead of weeks later. This opened doors beyond big-budget films—streaming shows, independent productions, and YouTube creators now use facial mocap. VTubers (virtual YouTubers) who perform live for millions of fans wouldn’t exist without these AI advances."
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#real-time-performance-reducing-latency-for-live-entertainment",
+    "href": "posts/mocap-ai-revolution/index.html#real-time-performance-reducing-latency-for-live-entertainment",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "Real-Time Performance: Reducing Latency for Live Entertainment",
+    "text": "Real-Time Performance: Reducing Latency for Live Entertainment\nVirtual idols and VTubers created a new challenge: mocap must happen in real-time during live performances. Unlike pre-recorded films that can be processed over days, live performances need instant translation from human to digital avatar.\nThe key factor is latency—the delay between a performer’s movement and their avatar’s response. For natural performance, latency must stay below 30 milliseconds (O’Sullivan & Dingliana, 2001). Above 50 milliseconds, audiences notice something feels “off.” Beyond 100 milliseconds, the lag is obvious and breaks the experience. Data scientists use multiple approaches to solve this. Predictive algorithms anticipate the next frame based on current movement patterns, effectively seeing into the future (Shiratori et al., 2008). The result is mocap that feels alive, turning smartphones into professional performance tools.\n\n\n\nKpop virtual idol group in Kcon 2023"
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#the-democratization-of-motion-capture",
+    "href": "posts/mocap-ai-revolution/index.html#the-democratization-of-motion-capture",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "The Democratization of Motion Capture",
+    "text": "The Democratization of Motion Capture\nThese AI breakthroughs have democratized motion capture. It’s no longer locked behind expensive studios. Apps like Move.ai and Plask let anyone with a smartphone capture motion data that would have required a professional studio a decade ago (Remondino & El-Hakim, 2006).\n\n\n\nThe Plask App for Mocap\n\n\nThe difference is remarkable. Professional studios achieve 99% precision, while smartphone mocap delivers 85-95% accuracy—enough for indie games, VTuber performances, and educational projects (Nakano et al., 2020). The cost? $100,000+ studio setups versus free apps or $20-50 monthly subscriptions.\nHowever, limits remain. Single cameras struggle with occlusion. Fast movements can confuse the AI. Fine details like finger movements are challenging. For blockbuster films requiring absolute precision, traditional studio mocap remains the gold standard. But for everyone else, the barrier has collapsed."
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#conclusion-the-future-is-now",
+    "href": "posts/mocap-ai-revolution/index.html#conclusion-the-future-is-now",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "Conclusion: The Future is Now",
+    "text": "Conclusion: The Future is Now\n\n\n\nThe Mocap Revolution Image\n\n\nMotion capture has traveled an extraordinary journey—from $500,000 studio setups to free smartphone apps. What once took hours of manual correction now happens automatically in milliseconds. Physical markers have given way to invisible AI tracking.\nData science hasn’t just improved mocap; it has torn down the walls that kept it exclusive. The bridge between human emotion and digital expression is now open to anyone with creativity and passion. As AI continues advancing, the only limit on bringing digital characters to life is our imagination."
+  },
+  {
+    "objectID": "posts/mocap-ai-revolution/index.html#references",
+    "href": "posts/mocap-ai-revolution/index.html#references",
+    "title": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture",
+    "section": "References",
+    "text": "References\nCMU Graphics Lab. (2024). CMU Motion Capture Database. http://mocap.cs.cmu.edu/\nHolden, D., Saito, J., & Komura, T. (2016). A deep learning framework for character motion synthesis and editing. ACM Transactions on Graphics, 35(4), 1-11.\nKitagawa, M., & Windsor, B. (2008). MoCap for Artists: Workflow and Techniques for Motion Capture. Focal Press.\nLugaresi, C., et al. (2019). MediaPipe: A framework for building perception pipelines. arXiv preprint arXiv:1906.08172.\nMenache, A. (2011). Understanding Motion Capture for Computer Animation (2nd ed.). Morgan Kaufmann.\nNakano, N., et al. (2020). Evaluation of 3D markerless motion capture accuracy using OpenPose with multiple video cameras. Frontiers in Sports and Active Living, 2, 50.\nOptiTrack. (2024). Motion Capture Systems and Pricing. https://optitrack.com\nO’Sullivan, C., & Dingliana, J. (2001). Collisions and perception. ACM Transactions on Graphics, 20(3), 151-168.\nRaissi, M., Perdikaris, P., & Karniadakis, G. E. (2019). Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations. Journal of Computational Physics, 378, 686-707.\nRemondino, F., & El-Hakim, S. (2006). Image-based 3D modelling: A review. The Photogrammetric Record, 21(115), 269-291.\nShiratori, T., et al. (2008). Simulating balance recovery responses to trips based on biomechanical principles. Proceedings of the 2008 ACM SIGGRAPH/Eurographics Symposium on Computer Animation, 37-46.\nVicon. (2024). Motion Capture Technology Overview. https://www.vicon.com"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Daily Feed for you",
+    "section": "",
+    "text": "From $10k studio to a smartphone: How AI Revolutionized Motion Capture\n\n\n\nAI\n\nMotion Capture\n\nData Science\n\n\n\nExploring how artificial intelligence transformed motion capture from expensive studio technology to accessible smartphone apps\n\n\n\n\n\nJan 17, 2025\n\n\nDaisy Zhou\n\n\n\n\n\nNo matching items"
+  }
+]
